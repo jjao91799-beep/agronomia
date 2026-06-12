@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agronomia Completa</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    background:#ecfdf5;
+}
+
+/* MENU */
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#166534;
+    color:white;
+    padding:20px;
+    position:fixed;
+    overflow:auto;
+}
+
+.sidebar h2{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.sidebar button{
+    width:100%;
+    margin:6px 0;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    background:white;
+    color:#166534;
+    transition:0.3s;
+}
+
+.sidebar button:hover{
+    background:#22c55e;
+    color:white;
+}
+
+/* CONTEÚDO */
+.content{
+    margin-left:260px;
+    padding:30px;
+    width:100%;
+}
+
+.page{
+    display:none;
+    animation:fade 0.5s ease;
+}
+
+.active{
+    display:block;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.card{
+    background:white;
+    padding:22px;
+    margin-top:15px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.img{
+    width:100%;
+    height:250px;
+    border-radius:12px;
+    margin:15px 0;
+    object-fit:cover;
+}
+
+h1,h2{
+    color:#166534;
+}
+
+h3{
+    color:#111827;
+    margin-bottom:8px;
+}
+
+.next{
+    margin-top:20px;
+    padding:10px 15px;
+    border:none;
+    background:#166534;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+.next:hover{background:#22c55e;}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<div class="sidebar">
+    <h2>Agronomia</h2>
+    <button onclick="showPage('home')">Início</button>
+    <button onclick="showPage('curso')">Sobre o Curso</button>
+    <button onclick="showPage('mercado')">Mercado</button>
+    <button onclick="showPage('pos')">Pós-graduação</button>
+    <button onclick="showPage('curiosidades')">Curiosidades</button>
+</div>
+
+<div class="content">
+
+<!-- INÍCIO -->
+<section id="home" class="page active">
+    <h1>Agronomia</h1>
+
+    <img class="img" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399">
+
+    <div class="card">
+        <h3>O que é Agronomia?</h3>
+        <p>
+        A Agronomia é a ciência que estuda e aplica técnicas para o cultivo do solo, produção agrícola,
+        manejo sustentável e aumento da produtividade rural, sempre respeitando o meio ambiente.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Importância da profissão</h3>
+        <p>
+        O engenheiro agrônomo é essencial para garantir a produção de alimentos, fibras e energia,
+        ajudando a alimentar a população mundial e preservar os recursos naturais.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Frase motivacional</h3>
+        <p><em>"Do solo nasce o futuro do mundo."</em></p>
+    </div>
+
+    <button class="next" onclick="showPage('curso')">Próxima ➜</button>
+</section>
+
+<!-- CURSO -->
+<section id="curso" class="page">
+    <h2>Sobre o Curso</h2>
+
+    <img class="img" src="https://images.unsplash.com/photo-1500595046743-cd271d694d30">
+
+    <div class="card">
+        <h3>Formação</h3>
+        <p>
+        O curso de Agronomia forma engenheiros agrônomos capazes de atuar em produção vegetal,
+        pecuária, solo, irrigação e tecnologia agrícola.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Duração</h3>
+        <p>
+        Em média 5 anos, com disciplinas teóricas, práticas em campo e estágios obrigatórios.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Disciplinas principais</h3>
+        <ul>
+            <li>Fertilidade do Solo</li>
+            <li>Fitotecnia</li>
+            <li>Climatologia Agrícola</li>
+            <li>Entomologia (insetos agrícolas)</li>
+            <li>Fitopatologia (doenças das plantas)</li>
+            <li>Irrigação e Drenagem</li>
+            <li>Máquinas Agrícolas</li>
+            <li>Biotecnologia Vegetal</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Habilidades desenvolvidas</h3>
+        <p>
+        Gestão rural, análise de solo, planejamento agrícola, controle de pragas, sustentabilidade e uso de tecnologia no campo.
+        </p>
+    </div>
+
+    <button class="next" onclick="showPage('mercado')">Próxima ➜</button>
+</section>
+
+<!-- MERCADO -->
+<section id="mercado" class="page">
+    <h2>Mercado de Trabalho</h2>
+
+    <img class="img" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef">
+
+    <div class="card">
+        <h3>Visão geral</h3>
+        <p>
+        O agronegócio é um dos setores mais fortes do Brasil, representando grande parte da economia nacional.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Salários</h3>
+        <p>
+        Variam de R$ 3.000 a R$ 15.000+, podendo ser maiores em cargos de gestão e consultoria agrícola.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Onde trabalhar</h3>
+        <ul>
+            <li>Fazendas e propriedades rurais</li>
+            <li>Empresas do agronegócio</li>
+            <li>Cooperativas agrícolas</li>
+            <li>Pesquisa científica</li>
+            <li>Órgãos públicos (EMBRAPA, etc.)</li>
+            <li>Consultoria rural</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Áreas de atuação</h3>
+        <ul>
+            <li>Produção vegetal</li>
+            <li>Gestão agrícola</li>
+            <li>Tecnologia no campo</li>
+            <li>Melhoramento genético</li>
+            <li>Controle de pragas</li>
+            <li>Sustentabilidade ambiental</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Tendências futuras</h3>
+        <p>
+        Agricultura de precisão, drones, sensores no solo, inteligência artificial no campo e produção sustentável.
+        </p>
+    </div>
+
+    <button class="next" onclick="showPage('pos')">Próxima ➜</button>
+</section>
+
+<!-- POS -->
+<section id="pos" class="page">
+    <h2>Pós-graduação</h2>
+
+    <img class="img" src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8">
+
+    <div class="card">
+        <h3>Especializações</h3>
+        <p>
+        Agronegócio, produção vegetal, solos, irrigação, fitotecnia e sustentabilidade agrícola.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Mestrado</h3>
+        <p>
+        Pesquisa em produtividade agrícola, biotecnologia e melhoramento de plantas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Doutorado</h3>
+        <p>
+        Estudos avançados em ciência do solo, agricultura sustentável e inovação agrícola.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Certificações</h3>
+        <ul>
+            <li>Pilotagem de drones agrícolas</li>
+            <li>Agricultura de precisão</li>
+            <li>Gestão rural</li>
+            <li>Consultoria agronômica</li>
+        </ul>
+    </div>
+
+    <button class="next" onclick="showPage('curiosidades')">Próxima ➜</button>
+</section>
+
+<!-- CURIOSIDADES -->
+<section id="curiosidades" class="page">
+    <h2>Curiosidades</h2>
+
+    <img class="img" src="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0">
+
+    <div class="card">
+        <h3>Fatos interessantes</h3>
+        <ul>
+            <li>O Brasil é um dos maiores produtores de alimentos do mundo</li>
+            <li>Um único hectare pode alimentar milhares de pessoas</li>
+            <li>Drones já são usados para monitorar plantações</li>
+            <li>A agricultura representa grande parte do PIB brasileiro</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Tecnologias modernas</h3>
+        <p>
+        Sensores de solo, drones, satélites, irrigação inteligente e IA aplicada ao campo.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Importância global</h3>
+        <p>
+        A agronomia é essencial para combater a fome mundial e garantir sustentabilidade ambiental.
+        </p>
+    </div>
+
+    <button class="next" onclick="showPage('home')">Voltar ao Início ⟲</button>
+</section>
+
+</div>
+
+<script>
+function showPage(id){
+    let pages = document.querySelectorAll(".page");
+    pages.forEach(p => p.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>
